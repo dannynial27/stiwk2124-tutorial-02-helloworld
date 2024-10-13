@@ -26,3 +26,9 @@
 
 
 ## Output/Result
+
+Main Thread Name: main
+Main Thread ID: 1
+Hello Thread Thread-1
+Hello Thread Thread-2
+Hello Thread Malaysia
