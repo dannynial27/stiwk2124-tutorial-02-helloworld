@@ -1,6 +1,6 @@
 ## Your Info:
-1. Matric Number
-1. Name
+1. Matric Number : 294692
+1. Name : MUHAMMAD DANIAL BIN MOHD FARIS
 
 ## Instruction:
 
